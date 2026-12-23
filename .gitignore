@@ -1,0 +1,6 @@
+*.exe
+.idea/
+.env
+*.local
+
+.local/
